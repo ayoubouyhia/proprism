@@ -12,8 +12,10 @@ env/
 # Variables d'environnement (ne jamais versionner la clé API)
 .env
 
-# Modèles entraînés (trop lourds et sensibles pour git)
-app/models/*.pkl
+# Modeles entraines : versionnes volontairement (repo prive, ~15 Mo au total)
+# pour permettre le deploiement direct sur Streamlit Community Cloud, qui
+# deploie uniquement depuis le contenu du repo GitHub sans etape d'upload
+# separee.
 
 # Cache pytest
 .pytest_cache/
